@@ -1,4 +1,5 @@
-import {buildFatigueMachine} from './fatigue-machine.js';
+import {createTestBench} from './test-bench.js';
+import {benchMode} from './test-bench-catalog.js';
 import * as THREE from './vendor/three.module.min.js';
 
 // The configuration owns logical machines. Their visual subtree is purely a
@@ -232,7 +233,7 @@ export function createSceneModel() {
           const machine=new THREE.Group();machine.name=machineId;machine.position.set(...position);machine.userData={...metadata,role:'logical-machine',selected:false,status};group.add(machine);
           const visual=new THREE.Group();visual.name=`visual:${resolvedCategory}`;visual.userData={role:'visual',category:resolvedCategory,detailLevel};machine.add(visual);
           const parts=builder();if(resolvedCategory==='fatigue'){
-            const rig=buildFatigueMachine({fixturePart});
+            const rig=createTestBench({fixturePart},null,benchMode(operation));
             rig.root.scale.setScalar(.66);
             rig.root.position.x=-.56;
             rig.root.traverse(obj=>{
