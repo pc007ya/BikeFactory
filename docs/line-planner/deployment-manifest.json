@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "generatedBy": "BikeFactory line-planner static build",
-  "sourceCommit": "c485ed7939d279ba2c0f0d41bb6568a4f1728c1e",
-  "generatedAt": "2026-12-01T15:12:38.790863+00:00",
-  "buildId": "bc58cb6eaf88eb93f66a",
+  "sourceCommit": "da6013f76fbacb0eab4ad15b5db6ffabdacc23a4",
+  "generatedAt": "2026-12-01T15:14:40.320972+00:00",
+  "buildId": "402966a6075d60b693dd",
   "entrypoint": "index.html",
   "files": [
     {
@@ -228,8 +228,8 @@
     },
     {
       "path": "fatigue-data.js",
-      "bytes": 5281,
-      "sha256": "660368fb8cc57d110a8fc51c2e849cecd7f5df2d8ec59b71b8788217179fc450"
+      "bytes": 5300,
+      "sha256": "eddf48fae216c5c726873cf75f6a8d2d3015be0bd25d55a8cc083e2e5a8fcbb8"
     },
     {
       "path": "fatigue-machine.js",
@@ -253,8 +253,8 @@
     },
     {
       "path": "fatigue.js",
-      "bytes": 13879,
-      "sha256": "19c9bc788bd6a0d2714ce9bdaf3436271c31cfb766cc9f44126de1d7229043d4"
+      "bytes": 13933,
+      "sha256": "7f075fab5d4dbab81557a267aea7ee9408fe0462d2baf9c9de0795cdce86ca16"
     },
     {
       "path": "handling-motion.js",
@@ -274,7 +274,7 @@
     {
       "path": "index.html",
       "bytes": 13091,
-      "sha256": "66d2d11d2afa6b15ceeae91cf03cf18f990653a6785a532a7039615c25d1b0db"
+      "sha256": "835ed0a624c979c1d1a070980916b604dbdccebe7e7a1952f874b76f58d3ae5b"
     },
     {
       "path": "industrial-assets.js",
