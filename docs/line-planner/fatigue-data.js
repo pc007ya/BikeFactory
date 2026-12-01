@@ -44,6 +44,7 @@ export function endOf(config){
   return isDrop(config.mode)?flight(config).duration:config.cycles/config.frequency;
 }
 export function simulated(t,config){
+  t=Math.max(0,t);
   const mode=config.mode??'horizontal';
   if(isDrop(mode)){
     const {points,radius,duration}=flight(config);

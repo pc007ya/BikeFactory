@@ -17,6 +17,7 @@ for(const mode of Object.keys(benchNames)){
   test(mode+' fixture mounts, responds to its signal and round trips its recording',()=>{
     const factory=createSceneModel(),machine=createTestBench(factory,null,mode);
     const config={mode,amplitude:300,cycles:2,frequency:1,span:defaultSpan,angle:14,dropMasses:machine.dropMasses};
+    assert.deepEqual(simulated(-.001,config),simulated(0,config));
     const duration=endOf(config),times=[0,duration*.21,duration*.72,duration];
     const samples=times.map(t=>simulated(t,config));
     const signature=()=>{machine.root.updateMatrixWorld(true);const numbers=[];

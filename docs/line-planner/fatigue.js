@@ -125,7 +125,8 @@ function tick(now){
     repeatAt=0;time=startTime();previous=now;
     state=recording?'回放中':falling()?'落下中':'循環施力中';
   }
-  const elapsed=(now-previous)/1000;previous=now;time=Math.min(endTime(),time+elapsed*Number($('rate').value));
+  const frameTime=Math.max(previous,now);
+  const elapsed=(frameTime-previous)/1000;previous=frameTime;time=Math.min(endTime(),time+elapsed*Number($('rate').value));
   if(time>=endTime()){
     const label=recording?'回放結束':falling()?'首次接觸 · 停止':'示範循環完成';
     if(!$('repeat').checked){stop(label);return;}
