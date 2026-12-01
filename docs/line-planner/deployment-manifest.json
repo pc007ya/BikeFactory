@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "generatedBy": "BikeFactory line-planner static build",
-  "sourceCommit": "d8f8dc727047a579d31ad97a4c3d74f67758f454",
-  "generatedAt": "2026-11-22T01:24:19.361730+00:00",
-  "buildId": "04479a159eac2274fdf3",
+  "sourceCommit": "c485ed7939d279ba2c0f0d41bb6568a4f1728c1e",
+  "generatedAt": "2026-12-01T15:12:38.790863+00:00",
+  "buildId": "bc58cb6eaf88eb93f66a",
   "entrypoint": "index.html",
   "files": [
     {
@@ -33,8 +33,8 @@
     },
     {
       "path": "app.js",
-      "bytes": 63454,
-      "sha256": "f366816ca4f01f713bc9e77e20a1bcf6783b17c6a1546ee4f57ebf99fef8e9d4"
+      "bytes": 63974,
+      "sha256": "fa37d66638fb7437b0933cda506a45d34385840b14da903f0f3c93277f72e18e"
     },
     {
       "path": "asset-framing.js",
@@ -228,8 +228,8 @@
     },
     {
       "path": "fatigue-data.js",
-      "bytes": 1676,
-      "sha256": "a38f76210c09c770041d1d01d92bb1e431f99cc06aa15d18a72ab66fdc709bc0"
+      "bytes": 5281,
+      "sha256": "660368fb8cc57d110a8fc51c2e849cecd7f5df2d8ec59b71b8788217179fc450"
     },
     {
       "path": "fatigue-machine.js",
@@ -238,23 +238,23 @@
     },
     {
       "path": "fatigue-rig.js",
-      "bytes": 3020,
-      "sha256": "b277c45435a11bf3c8cb51252a5e0cded8781f847b29e2d5bf4bf621c20efbff"
+      "bytes": 4917,
+      "sha256": "fb26c5872b2d55c263c9675539d397b5e16bff5dd7e36ebfbd5608d669deba5b"
     },
     {
       "path": "fatigue.css",
-      "bytes": 2950,
-      "sha256": "f78521195d514a787d75f80140673938f1fc944b0ce3e0f5a7af20a8f332e12a"
+      "bytes": 3550,
+      "sha256": "93027bd49ebded7e10630b94e4302a5114521e0953ed6d1e96a2800d150ee76b"
     },
     {
       "path": "fatigue.html",
-      "bytes": 2860,
-      "sha256": "64cfef7ecb5de2430598e33cc83af8e4efaa976a89b515df7033632a0ec4aebc"
+      "bytes": 4070,
+      "sha256": "e0141ce0e047ce9e24f025767790c1dbeeecc2dc01bda6d778a5a25cf692d63c"
     },
     {
       "path": "fatigue.js",
-      "bytes": 7664,
-      "sha256": "89433b038956cb088552c16120cdb4846964149a83ef75fb10e5e834c5065393"
+      "bytes": 13879,
+      "sha256": "19c9bc788bd6a0d2714ce9bdaf3436271c31cfb766cc9f44126de1d7229043d4"
     },
     {
       "path": "handling-motion.js",
@@ -267,9 +267,14 @@
       "sha256": "1d682982727b731a0e859e3db91ff7fef5060659aa67b91039188f4d8c3ba516"
     },
     {
+      "path": "impact-rigs.js",
+      "bytes": 8532,
+      "sha256": "28cb50fa101ed966594d00746534044483c5710b3991610281138e6e1a6b7f1f"
+    },
+    {
       "path": "index.html",
-      "bytes": 13032,
-      "sha256": "17591fc28c8e6a36c8027ed16d986dc213f286032c86e174541d7ac8055d3283"
+      "bytes": 13091,
+      "sha256": "66d2d11d2afa6b15ceeae91cf03cf18f990653a6785a532a7039615c25d1b0db"
     },
     {
       "path": "industrial-assets.js",
@@ -285,6 +290,11 @@
       "path": "manual-cart.js",
       "bytes": 13768,
       "sha256": "3dd2babd0071de2019bbaf23c0e234b5f81e1e3fb3966869c9f797b95096d116"
+    },
+    {
+      "path": "multi-fatigue-rigs.js",
+      "bytes": 14755,
+      "sha256": "94bc45d98a3b16a11c1b967c337537147990692daaa77f54d0028ea5d3ea6709"
     },
     {
       "path": "nvidia-assets.js",
@@ -303,18 +313,18 @@
     },
     {
       "path": "scene-model.js",
-      "bytes": 21097,
-      "sha256": "66ab768c2d029dfe807727eba25690ca70d40ed62745cf8f265fba1e42bfdc18"
+      "bytes": 21161,
+      "sha256": "bfbe74535adf8e3415fecbd36245eec5b6fa9a5ac5572da28e51d35c663f40a0"
     },
     {
       "path": "scene.js",
-      "bytes": 33261,
-      "sha256": "ed5133b2c265f118296cd8b8a924ff3c1b4c5cc7db7b977a1f03eb8ab90d9e1d"
+      "bytes": 33259,
+      "sha256": "f5a2e5f46f1c03c0e4cf5928f2525e2534473426a5358020e8c75168c24bc406"
     },
     {
       "path": "simulation.js",
-      "bytes": 17910,
-      "sha256": "076bc3992f76e3ae597b9b4df38dc5143f965e78fa66ef6dd1c7dbe037919589"
+      "bytes": 18062,
+      "sha256": "bdf13c6be2e14341252fe7ab532a74e6a1c99701e19ecb0b4c2b826a93948286"
     },
     {
       "path": "steerer-cut.js",
@@ -330,6 +340,16 @@
       "path": "style.css",
       "bytes": 6566,
       "sha256": "cf2b8b7e917de2e66e0390979a99391a7d70499c73461a0bf022765a931d3d57"
+    },
+    {
+      "path": "test-bench-catalog.js",
+      "bytes": 406,
+      "sha256": "67b35fc2478ea08b038c189a13c562f33b41eea635c8d72fe44420c7b74b8f4b"
+    },
+    {
+      "path": "test-bench.js",
+      "bytes": 910,
+      "sha256": "4dabd7e0bf7dcb1fd8c7f8ec7739f18d4d9b3693dbb5e1adf1922296de159e39"
     },
     {
       "path": "transport-floor.js",
